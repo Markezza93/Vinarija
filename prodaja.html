@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vinarija Kana | Prodaja i restorani</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="zaglavlje">
+    <nav class="navigacija">
+      <a href="index.html" class="logo">VINARIJA <span class="logo-akcent">KANA</span></a>
+      <ul class="meni">
+        <li><a href="index.html">Početna</a></li>
+        <li><a href="o-nama.html">O nama</a></li>
+        <li><a href="ponuda.html">Ponuda</a></li>
+        <li><a href="prodaja.html" class="aktivan">Prodaja</a></li>
+        <li><a href="o-autoru.html">O autoru</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="glavni-sadrzaj kontejner">
+    <h1 class="naslov-sekcije">Gde možete pronaći naša vina</h1>
+    <div class="linija"></div>
+    <p class="podnaslov-sekcije">
+      Zbog ograničene godišnje proizvodnje i vrhunskog kvaliteta, vina Vinarije Kana dostupna su isključivo u odabranim prestižnim restoranima i direktnim poručivanjem iz vinarije.
+    </p>
+
+    <h2 class="podnaslov-centar">Ekskluzivna vinska karta partnera</h2>
+    <div class="mreza-tri mreza-tri-donji-razmak">
+      <div class="kartica">
+        <i class="fa-solid fa-champagne-glasses"></i>
+        <h3>Klub književnika</h3>
+        <p>Beograd – Francuska 7</p>
+        <p class="kartica-opis">Kultno mesto tradicije, vrhunske gastronomije i pažljivo birane vinske selekcije.</p>
+      </div>
+
+      <div class="kartica">
+        <i class="fa-solid fa-wine-glass"></i>
+        <h3>Restoran Madera</h3>
+        <p>Beograd – Bulevar kralja Aleksandra 43</p>
+        <p class="kartica-opis">Sinonim za prefinjeni ambijent gde se naša vina savršeno uklapaju uz specijalitete kuće.</p>
+      </div>
+
+      <div class="kartica">
+        <i class="fa-solid fa-utensils"></i>
+        <h3>Restoran Franš</h3>
+        <p>Beograd – Bulevar oslobođenja 18a</p>
+        <p class="kartica-opis">Vrhunska usluga i ekskluzivna ponuda rezervisana za prave poznavaoce vina.</p>
+      </div>
+    </div>
+
+    <div class="mreza-dve">
+      <div>
+        <h2 class="podnaslov-levi">Posetite našu vinariju</h2>
+        <p class="pasus">
+          Degustacije i direktna kupovina ekskluzivnih boca mogući su uz prethodnu najavu u samoj vinariji.
+        </p>
+        <p class="kontakt-red"><i class="fa-solid fa-location-dot ikona-kontakt"></i> <strong>Lokacija:</strong> Vinogradarski put bb, Šumadija, Srbija</p>
+        <p class="kontakt-red"><i class="fa-solid fa-phone ikona-kontakt"></i> <strong>Telefon:</strong> +381 60 123 4567</p>
+        <p class="kontakt-red-zadnji"><i class="fa-solid fa-envelope ikona-kontakt"></i> <strong>Email:</strong> info@vinarijakana.rs</p>
+
+        <div class="mapa-kontejner">
+          <iframe
+            title="Lokacija Vinarije Kana"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2889.78623625081!2d21.39687197113862!3d43.59016869019887!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47568700172ef177%3A0x3b9d8b667e356f74!2sVinarija%20Kana!5e0!3m2!1ssr!2srs!4v1795973109404!5m2!1ssr!2srs" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            class="mapa-ram">
+          </iframe>
+        </div>
+      </div>
+
+      <div class="forma-kontejner">
+        <h2 class="forma-naslov">Pošaljite upit za cenu i rezervaciju</h2>
+        <form action="#" method="post">
+          <div class="forma-grupa">
+            <label for="ime">Ime i prezime *</label>
+            <input type="text" id="ime" name="ime" placeholder="Unesite vaše ime i prezime" required>
+          </div>
+
+          <div class="forma-grupa">
+            <label for="email">Email adresa *</label>
+            <input type="email" id="email" name="email" placeholder="vas.email@primer.com" required>
+          </div>
+
+          <div class="forma-grupa">
+            <label for="vino">Izaberite vino</label>
+            <select id="vino" name="vino">
+              <option value="cuvee-rouge">Kana Cuvée Rouge (Crveno)</option>
+              <option value="kana-blanc">Kana Blanc (Belo)</option>
+              <option value="oba">Oba vina / Degustacija</option>
+            </select>
+          </div>
+
+          <div class="forma-grupa">
+            <label for="kolicina">Željena količina (broj boca)</label>
+            <input type="number" id="kolicina" name="kolicina" min="1" max="100" value="6">
+          </div>
+
+          <div class="forma-grupa">
+            <label for="poruka">Dodatna napomena</label>
+            <textarea id="poruka" name="poruka" rows="4" placeholder="Unesite pitanje u vezi cene, dostave ili termina degustacije..."></textarea>
+          </div>
+
+          <button type="submit" class="dugme dugme-puna-sirina">Pošalji upit</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="futer">
+    <p>&copy; 2026 Vinarija Kana. Sva prava zadržana.</p>
+    <div class="drustvene-mreze">
+      <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+      <a href="prodaja.html" aria-label="Kontakt"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+  </footer>
+
+</body>
+</html>
