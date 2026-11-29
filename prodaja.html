@@ -31,24 +31,29 @@
       Zbog ograničene godišnje proizvodnje i vrhunskog kvaliteta, vina Vinarije Kana dostupna su isključivo u odabranim prestižnim restoranima i direktnim poručivanjem iz vinarije.
     </p>
 
-    <h2 class="podnaslov-centar">Ekskluzivna vinska karta partnera</h2>
-    <div class="mreza-tri mreza-tri-donji-razmak">
-      <div class="kartica">
-        <i class="fa-solid fa-champagne-glasses"></i>
-        <h3>Klub književnika</h3>
-        <p>Beograd – Francuska 7</p>
-        <p class="kartica-opis">Kultno mesto tradicije, vrhunske gastronomije i pažljivo birane vinske selekcije.</p>
-      </div>
-
-      <div class="kartica">
-        <i class="fa-solid fa-wine-glass"></i>
-        <h3>Restoran Madera</h3>
-        <p>Beograd – Bulevar kralja Aleksandra 43</p>
-        <p class="kartica-opis">Sinonim za prefinjeni ambijent gde se naša vina savršeno uklapaju uz specijalitete kuće.</p>
-      </div>
+    <h2 class="podnaslov-centar">Vinska karta partnera</h2>
+    <div id="vino-crveno" class="vino-detalji">
+      <h2 class="vino-naslov">Monkey Garden</h2>
+      <p class="opis-moto">
+        Kneza Viseslava 51, Beograd
+      </p>
+      <p>
+        Opušten i prijatan prostor pogodan kako za solo posete i rad na laptopu, tako i za veća društva. Gostima je na raspolaganju sedenje unutra i na otvorenom, a lokal je pogodan i za praćenje sportskih prenosa.
+      </p>
+      
     </div>
-<br/><br/><br/><br/><br/>
-    <div class="mreza-dve">
+
+    <div id="vino-belo" class="vino-detalji vino-detalji-belo">
+      <h2 class="vino-naslov">Kakadu Concept Bar</h2>
+      <p class="opis-moto">
+        Kneza Viseslava 132, Beograd
+      </p>
+      <p>
+        Dinamičan i živahan komšijski bar modernog uređenja, koji je skoro uvek pun i odiše energijom lokalnog okupljališta. Ima prostranu baštu idealnu za dnevnu kafu i večernja pića sa ekipom.
+      </p>
+      
+    </div>
+    <div class="mreza-dve mreza-vrh">
       <div>
         <h2 class="podnaslov-levi">Posetite našu vinariju</h2>
         <p class="pasus">
@@ -90,13 +95,13 @@
           </div>
 
           <div class="forma-grupa">
-            <label for="kolicina">Željena količina (broj boca)</label>
-            <input type="number" id="kolicina" name="kolicina" min="1" max="100" value="6">
+            <label for="kolicina">Željena količina (broj boca) *</label>
+            <input type="number" id="kolicina" name="kolicina" min="1" max="100" value="1" required>
           </div>
 
           <div class="forma-grupa">
             <label for="poruka">Dodatna napomena</label>
-            <textarea id="poruka" name="poruka" rows="4" placeholder="Pitajte sta god vas zanima"></textarea>
+            <textarea id="poruka" name="poruka" rows="4" placeholder="Dodatne informacije"></textarea>
           </div>
 
           <button type="submit" class="dugme dugme-puna-sirina">Pošalji upit</button>
@@ -108,7 +113,7 @@
   <footer class="futer">
     <p>&copy; 2026 Vinarija Kana. Sva prava zadržana.</p>
     <div class="drustvene-mreze">
-      <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="https://www.instagram.com/vinarijakana/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
       <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
       <a href="prodaja.html" aria-label="Kontakt"><i class="fa-solid fa-envelope"></i></a>
     </div>

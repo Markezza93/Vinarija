@@ -216,7 +216,9 @@ h1, h2, h3, h4 {
 .mreza-dve-donji-razmak {
   margin-bottom: 4rem;
 }
-
+.mreza-vrh {
+  align-items: start;
+}
 .mreza-tri {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -510,3 +512,52 @@ h1, h2, h3, h4 {
 .drustvene-mreze a:hover {
   color: #f5efe6;
 }
+.vino-blok {
+  display: flex;
+  align-items: center; /* drži flašu centriranu u odnosu na ceo blok opisa */
+  justify-content: center;
+  gap: 64px;
+  max-width: 1240px;
+  width: 92%;
+  margin: 0 auto;
+  padding: 70px 0;
+  border-bottom: 1px solid rgba(176, 137, 86, 0.25);
+}
+
+.vino-blok:last-of-type {
+  border-bottom: none;
+}
+
+.vino-slika-okvir {
+  flex: 0 0 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Osnovno podešavanje za sve flaše */
+.vino-slika-okvir img {
+  position: static !important;
+  width: 260px !important;
+  max-width: none !important;
+  object-fit: contain !important;
+  transform: none !important;
+  filter: drop-shadow(-12px 14px 18px rgba(0, 0, 0, 0.14));
+  transition: transform 0.35s ease;
+}
+
+/* OVDE ŠTELUJEŠ VISINU POJEDINAČNIH FLAŠA NA DESKTOPU */
+.vino-crveno .vino-slika-okvir img {
+  height: 100px; /* promeni na npr. 540px, 600px, 640px... */
+}
+
+.vino-belo .vino-slika-okvir img {
+  height: 520px; /* prilagodi ako je opis kraći ili slika drugačije isečena */
+}
+
+.vino-slika-okvir img:hover {
+  transform: translateY(-4px) !important;
+}
+
+/* Ako želiš da se flaša i tekst poravnaju od vrha umesto po sredini,
+   promeni u .vino-blok: align-items: flex-start; */
